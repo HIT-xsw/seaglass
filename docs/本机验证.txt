@@ -1,0 +1,54 @@
+
+> seaglass-workspace@1.0.0 qa
+> npm run check && npm run build && npm test && npm run e2e
+
+
+> seaglass-workspace@1.0.0 check
+> tsc --noEmit
+
+
+> seaglass-workspace@1.0.0 build
+> node scripts/build.mjs
+
+Seaglass built 332376
+
+> seaglass-workspace@1.0.0 test
+> node --test tests/core.test.mjs tests/desktop.test.mjs
+
+✔ built-in scene integrity and locked preferences on restart (3.371ms)
+✔ configuration round trip (0.313ms)
+✔ no personal fields in template (0.3911ms)
+✔ invalid fields and limits (0.9372ms)
+✔ optional module disabled safely (0.2789ms)
+✔ user preferences override imported scene independently (0.3867ms)
+✔ sentence splitting in Chinese, English and code (0.6429ms)
+✔ draft combinations and insertions (2.0945ms)
+✔ numeric, unit, negation and protected terms (0.8908ms)
+✔ round-trips Chinese and English paragraphs and catches repeated omissions (0.9349ms)
+✔ excerpt ordering and markup stay text (0.2409ms)
+✔ palette fallback maintains contrast (0.3128ms)
+✔ Codex | MCP stdio + UI + private handoff (2412.3402ms)
+✔ Antigravity | MCP stdio + UI + private handoff (2392.2833ms)
+✔ WorkBuddy | MCP stdio + UI + private handoff (2314.7055ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 8264.0785
+
+> seaglass-workspace@1.0.0 e2e
+> node tests/browser.mjs && node tests/studio.mjs
+
+drag handle resize
+genuine toolbar action, optional permissions, two returns and stale message
+panel, resize, template editor, chat binding, export boundary
+two concurrent tabs, SPA navigation, account changes and unsigned fallback
+cleanup and independent extension window
+10 widths, dialogs and Escape
+personal image: invalid file, preview, cancel, apply, no persistent copy
+reading, excerpts, ordering, jump, review, flags, undo and reset
+safe download, invalid/valid import, rollback, shortcut, mobile, zero external HTTP
+browser: local URL, replay failure & sandboxed MCP App handshake
